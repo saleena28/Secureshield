@@ -101,6 +101,14 @@ security assessments.
  
 Only scan websites and systems that you
 own or have explicit permission to test.
+
+##  Future Enhancements
+
+- Web-based dashboard
+- Automated PDF reporting
+- Enhanced vulnerability detection
+- Improved severity classification
+- Interactive security analytics
  
 ## Developer
  
